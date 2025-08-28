@@ -1,1 +1,3 @@
-Olá, meu nome é Oky
+Olá, meu nome é Oky!
+Sou aluno do curso de ciência da computação
+
